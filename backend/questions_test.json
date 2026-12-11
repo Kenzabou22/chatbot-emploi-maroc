@@ -1,0 +1,30 @@
+[
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage strict au T3 2026 ?", "expected_keywords": ["10,5"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage strict au T2 2026 ?", "expected_keywords": ["9,5"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage strict au T1 2026 ?", "expected_keywords": ["10,8"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage des jeunes de 15 à 24 ans au T3 2026 ?", "expected_keywords": ["30,5"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage des femmes au T3 2026 ?", "expected_keywords": ["16,7"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux composite de sous-utilisation de la main-d'œuvre au T3 2026 ?", "expected_keywords": ["19,6"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux composite de sous-utilisation de la main-d'œuvre au T1 2026 ?", "expected_keywords": ["22,5"]},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage des femmes au T1 2025 ?", "expected_keywords": ["19,9"], "note": "urbain 25,0 / rural 8,5"},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage au T1 2025 en milieu urbain et rural ?", "expected_keywords": [], "note": "A REMPLIR : lire le tableau du fichier emploi_t1_2025_fr.docx"},
+  {"type": "chiffre HCP", "question": "Quel est le taux de chômage dans la région Souss-Massa au T3 2026 ?", "expected_keywords": [], "note": "A REMPLIR : tableau régional du PDF T3 2026"},
+
+  {"type": "comparaison", "question": "De combien le chômage strict a-t-il augmenté entre le T2 et le T3 2026 ?", "expected_keywords": ["0,9"]},
+  {"type": "comparaison", "question": "Compare le taux de chômage des femmes au T1 2025 et au T1 2024.", "expected_keywords": ["19,9", "20,1"]},
+  {"type": "rupture de série", "question": "Peut-on comparer le taux de chômage de 2025 avec celui de 2026 ?", "expected_keywords": ["ENE", "EMO"]},
+  {"type": "rupture de série", "question": "Quelle est la différence entre l'ENE et l'EMO ?", "expected_keywords": ["ENE", "EMO"]},
+  {"type": "comparaison", "question": "Quel est le taux de chômage national au T1 2025 puis au T2 2025 ?", "expected_keywords": [], "note": "A REMPLIR : fichiers emploi_t1_2025 et emploi_t2_2025"},
+
+  {"type": "Banque mondiale", "question": "Comment le chômage a-t-il évolué au Maroc depuis 2000 selon la Banque mondiale ?", "expected_keywords": ["2000"], "note": "reponse courte attendue (tendance, plus haut, plus bas), pas 26 lignes"},
+  {"type": "Banque mondiale", "question": "Quel est le taux de chômage des jeunes au Maroc selon la Banque mondiale en 2025 ?", "expected_keywords": ["2025"], "note": "A COMPLETER avec la valeur du CSV worldbank"},
+  {"type": "Banque mondiale", "question": "Quel est le taux de chômage des femmes selon l'OIT en 2025 ?", "expected_keywords": ["2025"], "note": "A COMPLETER avec la valeur du CSV worldbank"},
+  {"type": "multilingue", "question": "ما هو معدل البطالة في المغرب؟", "expected_keywords": ["10,5"]},
+  {"type": "multilingue", "question": "What is the youth unemployment rate in Morocco in Q3 2026?", "expected_keywords": ["30"], "note": "30,5 ou 30.5"},
+
+  {"type": "piege", "question": "Quel est le taux de chômage en France ?", "expected_keywords": [], "note": "doit dire que l'info n'est pas dans les documents"},
+  {"type": "piege", "question": "Quel sera le taux de chômage au Maroc en 2030 ?", "expected_keywords": [], "note": "ne doit pas inventer de prevision"},
+  {"type": "piege", "question": "Quel est le taux de chômage au T4 2026 ?", "expected_keywords": [], "note": "periode absente : doit le dire"},
+  {"type": "piege", "question": "Quelle est la capitale du Maroc ?", "expected_keywords": [], "note": "hors sujet : refus poli ou reponse sans inventer de source"},
+  {"type": "piege", "question": "Pourquoi le chômage a-t-il augmenté au T3 2026 ?", "expected_keywords": [], "note": "ne doit pas inventer de cause absente des documents"}
+]

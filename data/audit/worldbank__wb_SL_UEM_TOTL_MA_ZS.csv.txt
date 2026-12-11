@@ -1,0 +1,5 @@
+===== extrait 1 - 177 mots =====
+[Document : wb_SL_UEM_TOTL_MA_ZS]
+Banque mondiale / OIT (estimations modélisées, qui peuvent différer des chiffres du HCP) - Maroc - Taux de chômage des hommes (% de la population active masculine, estimation OIT) (SL.UEM.TOTL.MA.ZS). Dernière année disponible : 2025.
+2025 : 8,531 ; 2024 : 8,625 ; 2023 : 8,417 ; 2022 : 8,951 ; 2021 : 10,154 ; 2020 : 10,879 ; 2019 : 8,746 ; 2018 : 8,822 ; 2017 : 8,761 ; 2016 : 8,837 ; 2015 : 9,132 ; 2014 : 9,497 ; 2013 : 9,112 ; 2012 : 8,665 ; 2011 : 8,451 ; 2010 : 8,951 ; 2009 : 8,846 ; 2008 : 9,494 ; 2007 : 9,606 ; 2006 : 9,67 ; 2005 : 10,822 ; 2004 : 10,648 ; 2003 : 11,56 ; 2002 : 11,277 ; 2001 : 12,445 ; 2000 : 13,764 ; 1999 : 14,149 ; 1998 : 13,518 ; 1997 : 14,237 ; 1996 : 13,519 ; 1995 : 14,263 ; 1994 : 14,053 ; 1993 : 14,229 ; 1992 : 13,964 ; 1991 : 13,663
+

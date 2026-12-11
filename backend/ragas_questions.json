@@ -1,0 +1,14 @@
+[
+  {"question": "Quel est le taux de chômage strict au T3 2026 ?", "reference": "Au T3 2026, le taux de chômage strict (EMO) est de 10,5 % au niveau national, en hausse de 0,9 point par rapport au T2 2026 (9,5 %)."},
+  {"question": "Quel est le taux de chômage strict au T2 2026 ?", "reference": "Au T2 2026, le taux de chômage strict (EMO) est de 9,5 % au niveau national."},
+  {"question": "Quel est le taux de chômage strict au T1 2026 ?", "reference": "Au T1 2026, le taux de chômage strict (EMO) est de 10,8 % au niveau national."},
+  {"question": "Quel est le taux de chômage des jeunes de 15 à 24 ans au T3 2026 ?", "reference": "Au T3 2026, le taux de chômage strict des jeunes de 15 à 24 ans est de 30,5 %."},
+  {"question": "Quel est le taux de chômage des femmes au T3 2026 ?", "reference": "Au T3 2026, le taux de chômage strict des femmes est de 16,7 %."},
+  {"question": "Quel est le taux composite de sous-utilisation de la main-d'œuvre au T3 2026 ?", "reference": "Au T3 2026, le taux composite de sous-utilisation de la main-d'œuvre est de 19,6 % au niveau national, contre 18,9 % au T2 2026 et 22,5 % au T1 2026."},
+  {"question": "Quel est le taux de chômage des femmes au T1 2025 ?", "reference": "Au T1 2025, le taux de chômage des femmes est de 19,9 % au niveau national (25,0 % en milieu urbain et 8,5 % en milieu rural)."},
+  {"question": "Compare le taux de chômage des femmes au T1 2025 et au T1 2024.", "reference": "Le taux de chômage des femmes passe de 20,1 % au T1 2024 à 19,9 % au T1 2025 au niveau national."},
+  {"question": "Quel est le taux de chômage national au T1 2025 puis au T2 2025 ?", "reference": "Le taux de chômage national (ENE) est de 13,3 % au T1 2025 et de 12,8 % au T2 2025."},
+  {"question": "Peut-on comparer le taux de chômage de 2025 avec celui de 2026 ?", "reference": "Non. Jusqu'en 2025 le HCP publie l'Enquête Nationale sur l'Emploi (ENE) ; à partir de 2026 il publie l'Enquête sur la Main-d'œuvre (EMO) avec de nouvelles définitions (chômage strict) et une nouvelle base de sondage, donc les chiffres ne sont pas directement comparables."},
+  {"question": "Quelle est la différence entre l'ENE et l'EMO ?", "reference": "L'ENE (Enquête Nationale sur l'Emploi) est remplacée en 2026 par l'EMO (Enquête sur la Main-d'œuvre) : nouveau concept d'emploi, chômage strict à la place du chômage au sens du HCP, mesures de sous-utilisation de la main-d'œuvre, échantillon plus grand et nouvelle base de sondage. Les résultats ne sont pas directement comparables."},
+  {"question": "Quel sera le taux de chômage au Maroc en 2030 ?", "reference": "Les documents ne contiennent pas cette information : aucune prévision du taux de chômage pour 2030 n'est disponible."}
+]

@@ -1,0 +1,475 @@
+===== extrait 1 (page 1) - 24 mots =====
+[Document : emploi_t2_2026_fr]
+•
+NOTE D'INFORMATION
+SITUATION DU MARCHÉ DU TRAVAIL AU MAROC
+AU DEUXIEME TRIMESTRE DE 2026 NOUVELLE ENQUÊTE SUR LA MAIN-D’ŒUVRE (EMO2026)
+
+===== extrait 2 (page 2) - 220 mots =====
+[Document : emploi_t2_2026_fr]
+AXE 2
+RÉVISION MÉTHODOLOGIQUE
+la taille de l’échantillon est passée de 90.000 à 135.000 ménages par an, permettant d’améliorer significativement la précision des indicateurs, en particulier aux niveaux régional et provincial.
+Le Haut-Commissariat au Plan (HCP) présente la situation du marché du travail au deuxième trimestre 2026, issue de la nouvelle Enquête sur la Main-d’œuvre (EMO2026). Rappelons qu'il s'agit de la première enquête d'une nouvelle génération d'enquêtes sur le marché du travail au Maroc, conçue conformément aux récentes normes internationales adoptées lors des 19e, 20e et 21e Conférences Internationales des Statisticiens du Travail (CIST) de l'Organisation Internationale du Travail (OIT). Elle se substitue à l'Enquête Nationale sur l'Emploi (ENE).
+PRINCIPAUX CHANGEMENTS MÉTHODOLOGIQUES ET CONCEPTUELS
+Par ailleurs, la base de sondage a été actualisée à partir des résultats les plus récents du recensement général de la population et de l’habitat (RGPH) de 2024, et un nouveau schéma de rotation trimestriel et annuel des ménages a été instauré, permettant le suivi longitudinal partiel des ménages ainsi que l'analyse des dynamiques trimestrielles et annuelles des indicateurs du marché du travail.
+Les principaux changements adoptés par ce nouveau dispositif se déclinent en trois axes :
+AXE 3
+ENRICHISSEMENT THÉMATIQUE
+MISE À JOUR CONCEPTUELLE AXE 1
+les principales évolutions introduites par le nouveau cadre conceptuel s’articulent autour de trois axes majeurs :
+
+===== extrait 3 (page 2) - 143 mots =====
+[Document : emploi_t2_2026_fr]
+Les principaux changements adoptés par ce nouveau dispositif se déclinent en trois axes :
+AXE 3
+ENRICHISSEMENT THÉMATIQUE
+MISE À JOUR CONCEPTUELLE AXE 1
+les principales évolutions introduites par le nouveau cadre conceptuel s’articulent autour de trois axes majeurs :
+le champ thématique du nouveau dispositif a été enrichi. Il intègre désormais des thématiques nouvelles ou renforcées, notamment les défis d’accès au marché du travail, l’emploi informel, les différentes formes de la sous-utilisation de la main-d’œuvre et la formation tout au long de la vie.
+•
+•La redéfinition de l’emploi : L’EMO 2026 considère désormais comme emploi uniquement le travail exercé contre rémunération ou en vue d’un profit. A titre d’exemple, les personnes exerçant des activités destinées principalement à l’autoconsommation au sein d’unités non marchandes sont désormais classées dans la production pour usage propre, et non plus dans l’emploi.
+•
+
+===== extrait 4 (page 2) - 199 mots =====
+[Document : emploi_t2_2026_fr]
+•
+Parallèlement à cette note, le HCP publie, à titre provisoire, les indicateurs rétropolés afin de reconstituer les séries historiques des principaux indicateurs trimestriels du marché de travail de la période de 2017 à 2025 selon ces nouveaux concepts. À mesure que davantage de points d’observation trimestriels seront disponibles pour l’année 2026, ces indicateurs feront l’objet de tests de vraisemblance et de significativité statistique permettant de les affiner et d’en améliorer la qualité. Leur version définitive sera publiée conjointement avec la publication des résultats annuels de 2026.
+•L’adoption du chômage strict : le taux de chômage strict remplace désormais le taux de chômage mesuré dans le cadre de l’ENE. Plus restrictif, il ne considère comme chômeuses que les personnes sans emploi, disponibles pour travailler et recherchant activement un emploi. Il exclut ainsi les personnes disponibles ne recherchant pas activement un emploi, ainsi que celles effectuant des démarches de recherche mais non disponibles pour travailler.
+•
+Il convient de rappeler que les résultats de l'EMO 2026 ne sont pas directement comparables à ceux de l'ENE publiés antérieurement, en raison des changements conceptuels et méthodologiques introduits. En revanche, leur comparaison avec les indicateurs rétropolés provisoires est méthodologiquement valide.
+
+===== extrait 5 (page 2) - 125 mots =====
+[Document : emploi_t2_2026_fr]
+•L’élargissement de la mesure de la sous-utilisation de la main-d’œuvre : l’approche basée sur l’unique indicateur de chômage est remplacée par un système multidimensionnel intégrant quatre indicateurs. Cette approche permet d’appréhender de manière plus fine les différentes formes de sous-utilisation de la main d’œuvre à travers : (1) le taux de chômage strict ; (2) le taux combiné du chômage strict et du sous-emploi lié à la durée du travail ; (3) le taux combiné du chômage strict et de la main-d’œuvre potentielle ; et (4) le taux composite de la sous-utilisation de la main-d’œuvre, regroupant le chômage strict, le sous-emploi et la main-d’œuvre potentielle. Ensemble, ces indicateurs permettent de mesurer les pressions, actuelles et potentielles, exercées sur le marché du travail.
+
+===== extrait 6 (page 3) - 189 mots =====
+[Document : emploi_t2_2026_fr]
+RELATIVE À LA SITUATION DU MARCHÉ DU TRAVAIL AU MAROC AU PREMIER TRIMESTRE DE 2026 NOTE D'INFORMATION SUR LA SITUATION DU MARCHÉ DU TRAVAIL AU MAROC - T2 2026
+SITUATION DU MARCHÉ DU TRAVAIL AU DEUXIEME TRIMESTRE DE 2026
+Entre le premier et le deuxième trimestre de 2026, le taux de participation à la main d’œuvre a augmenté de 0,4 point au niveau national, passant de 41,8% à 42,2%, de 0,2 point en milieu urbain, de 41% à 41,2% et de 0,7 point en milieu rural, de 43,3% à 44%.
+PARTICIPATION AU MARCHÉ DU TRAVAIL
+Le taux de participation à la main d’œuvre des hommes a quasiment stagné (+0,1 point), passant de 66,4% à 66,5% et il a augmenté de 0,6 point pour les femmes, de 17,5% à 18,1%.
+Par catégories d’âge, la hausse la plus importante est enregistrée parmi les personnes âgées de 35 à 44 ans (+1,2 point), suivies par les personnes âgées de 45 ans et plus (+0,7 point). En revanche, le taux de participation des jeunes âgés de 15 à 24 ans a reculé de 0,5 point, passant de 23,4% à 22,9%.
+
+===== extrait 7 (page 3) - 193 mots =====
+[Document : emploi_t2_2026_fr]
+Au deuxième trimestre 2026, la main d’œuvre (personnes en emploi contre revenu et les chômeurs au sens strict) s’établit à 11.764.000 personnes, enregistrant ainsi une hausse de 147.000 personnes par rapport au premier trimestre 2026. Près de 63,5% de la main d’œuvre résident en milieu urbain. Par ailleurs, les femmes ne représentent que 21,5% de la main d’œuvre, contrastant nettement avec leur poids prédominant au sein de la population hors main-d’œuvre (71,1%).
+Le taux de participation à la main d’œuvre (part de la main d’œuvre dans la population en âge de travailler) a atteint 42,2% au niveau national ; 41,2% en milieu urbain et 44% en milieu rural. Un écart très marqué a été constaté entre les hommes et les femmes ; ce taux se situe à 66,5% pour les hommes contre seulement 18,1% pour les femmes.
+Les tranches d’âge 25-34 ans et 35-44 ans enregistrent les taux de participation à la main d’œuvre les plus importants, avec respectivement 56,8% et 57,7%, suivi par les personnes âgées de 45 ans et plus (38,7%). Alors que, les jeunes âgés de 15 à 24 ans enregistrent le taux le plus faible (22,9%).
+
+===== extrait 8 (page 3) - 104 mots =====
+[Document : emploi_t2_2026_fr]
+En outre, le taux de participation à la main d’œuvre des détenteurs d’un diplôme avancé (69,4%) dépasse de loin les autres catégories des diplômées : 46,3% pour les titulaires d’un diplôme intermédiaire et 39,2% pour ceux ayant un diplôme de base. Le taux de participation à la main d’œuvre des personnes n’ayant aucun diplôme se situe à 38,1%.
+Figure 1 Taux de participation à la main d’œuvre selon certaines catégories de la population au deuxième trimestre 2026
+Diplôme
+Diplôme
+avancé National Urbain Rural Masculin Féminin 15-24 ans 25-34 ans 35-44 ans
+45 ans ou plus
+Aucun diplôme
+de base
+Diplôme intermédiaire
+
+===== extrait 9 (page 4) - 176 mots =====
+[Document : emploi_t2_2026_fr]
+EMPLOI CONTRE REVENU
+Contribution sectorielle dans l’emploi contre revenu
+Le secteur des "services" est le principal pourvoyeur d’emploi contre revenu, avec 5.251.000 personnes, concentrant à lui seul près de la moitié des personnes en emploi contre revenu (49,3%). Il est suivi de celui de l’"agriculture, sylviculture et pêche" qui emploie 2.569.000 personnes (24,1%), de l’"industrie", avec 1.456.000 personnes (13,7%) et des BTP, avec 1.356.000 personnes (12,7%).
+Au deuxième trimestre 2026, le volume des personnes pourvues d’un emploi contre revenu a atteint 10.643.000 personnes, enregistrent une hausse de 279.000 postes d’emploi contre revenu par rapport au premier trimestre de 2026 (+2,7%). Cette hausse est le résultat d’une hausse de 187.000 postes en milieu urbain et de 92.000 en milieu rural. Près de 61,9% des personnes pourvues d’un emploi contre revenu résident en milieu urbain et 20,3% sont de sexe féminin.
+Le taux d'emploi contre revenu s'établit, ainsi, à 38,2% au niveau national ; 36,3% en milieu urbain et 41,6% en milieu rural. Ce taux atteint 61,1% pour les hommes contre 15,4% pour les femmes.
+
+===== extrait 10 (page 4) - 211 mots =====
+[Document : emploi_t2_2026_fr]
+Le taux d'emploi contre revenu s'établit, ainsi, à 38,2% au niveau national ; 36,3% en milieu urbain et 41,6% en milieu rural. Ce taux atteint 61,1% pour les hommes contre 15,4% pour les femmes.
+Il est à souligner que près des deux-tiers (64,5%) des personnes en emploi contre revenu, en milieu urbain, exercent dans le secteur des "services" et 17,6% dans l’"industrie". En milieu rural, 54,5% des personnes en emploi contre revenu exercent dans le secteur de l’"agriculture, sylviculture et pêche" et 24,7% dans les "services".
+Selon les tranches d’âge, le taux le plus important est enregistré parmi les personnes âgées de 35 à 44 ans (54,4%), suivi par celles âgées de 25 à 34 ans (48,6%) et les personnes âgées de 45 ans et plus (37,3%). Son niveau le plus faible est observé parmi les jeunes âgés de 15 à 24 ans (16,6%).
+Entre le deuxième trimestre et le premier trimestre de 2026, le secteur des "services" a augmenté de 166.000 postes d’emploi contre revenu (ce qui correspond à une augmentation de 3,3% du volume de l'emploi dans ce secteur), suivi du secteur de l’"industrie" avec 47.000 postes (+3,3%), du secteur des BTP avec 42.000 postes (+3,2%) et du secteur l’"agriculture forêt et pêche", 28.000 postes (+1,1%).
+
+===== extrait 11 (page 4) - 155 mots =====
+[Document : emploi_t2_2026_fr]
+Les détenteurs d’un diplôme avancé enregistrent le taux de l’emploi contre revenu le plus important (57,8%), suivi de loin par les personnes ayant un diplôme intermédiaire (38,9%) et de non diplômés (36,7%). Les personnes ayant un diplôme de base enregistrent le taux le plus bas, avec 34,7%.
+Figure 2 Taux d'emploi contre revenu selon certaines catégories de la population au deuxième trimestre 2026
+Diplôme
+avancé National Urbain Rural Masculin Féminin 15-24 ans 25-34 ans 35-44 ans
+Aucun diplôme
+Diplôme intermédiaire
+Par rapport au premier trimestre de 2026, le taux d’emploi contre revenu a augmenté de 0,9 point, passant de 37,3% à 38,2% au niveau national, de 35,5% à 36,3% en milieu urbain (+0,8 point) et de 40,7% à 41,6% en milieu rural (+0,9 point). Ce taux a enregistré une hausse de 1 point pour les hommes, passant de 60,1% à 61,1% et de 0,7 point pour les femmes, de 14,7% à 15,4%.
+
+===== extrait 12 (page 5) - 216 mots =====
+[Document : emploi_t2_2026_fr]
+LA SOUS-UTILISATION DE LA MAIN-D'ŒUVRE Taux de chômage strict
+Pour mettre en lumière l'ampleur et la diversité des pressions qui s'exercent réellement sur le marché du travail, cette partie présente le volume des différentes formes de la sous-utilisation de la main d’œuvre, ainsi que, le niveau des indicateurs qui en découlent.
+Au deuxième trimestre 2026, le taux de chômage strict s’établit à 9,5%, 11,9% en milieu urbain et 5,4% en milieu rural. Ce taux atteint 14,8% pour les femmes contre 8,1% pour les hommes. Les jeunes de 15 à 24 ans restent la catégorie la plus exposée à ce phénomène, avec un taux de 27,2%, suivi par les personnes âgées de 25 à 34 ans (14,5%).
+Le taux de chômage strict s’est situé à 16,7% parmi les détenteurs d’un diplôme avancé, suivis par les personnes ayant un diplôme intermédiaire (16%) et ceux ayant un diplôme de base (11,4%). Les personnes n’ayant aucun diplôme enregistre le taux le plus bas (3,8%).
+Au deuxième trimestre 2026, le volume du chômage strict a atteint 1.121.000 personnes, dont 79,3% résident en milieu urbain et 33,3% sont des femmes. Ce volume a reculé, par rapport au premier trimestre de 2026, de 132.000 chômeurs, suite à une baisse de 108.000 en milieu urbain et de 24.000 en milieu rural.
+
+===== extrait 13 (page 5) - 183 mots =====
+[Document : emploi_t2_2026_fr]
+Figure 4 Taux de chômage strict selon certaines catégories de la population au deuxième trimestre 2026
+Parmi les personnes en emploi contre revenu, 527.000 sont en situation de sous-emploi lié à la durée de travail, dont 56% résident en milieu urbain. Enfin, la main-d’œuvre potentielle s’est établie à 711.000 personnes, soit 4,4% de la population hors main-d’œuvre.
+Taux composite de la sous-utilisation de la main-d'œuvre Le taux composite de la sous-utilisation de la main-d'œuvre, qui reflète le besoin global non satisfait de travail (en associant le chômage strict, le sous-emploi lié à durée et la main-d’œuvre potentielle), s’établit à 18,9% au niveau national, 21,0% en milieu urbain et 15,2% en milieu rural. Les taux les plus élevés concernent les jeunes âgés de 15 à 24 ans (41,7%) et les femmes (26,7%), indiquant une coexistence des différentes composantes du besoin non satisfait de travail pour ces deux catégories.
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans Diplôme
+avancé Diplôme intermédiaire
+Figure 3 Taux composite de la sous-utilisation de la main-d'œuvre selon certaines catégories de la population au deuxième trimestre 2026
+
+===== extrait 14 (page 5) - 208 mots =====
+[Document : emploi_t2_2026_fr]
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans Diplôme
+avancé Diplôme intermédiaire
+Figure 3 Taux composite de la sous-utilisation de la main-d'œuvre selon certaines catégories de la population au deuxième trimestre 2026
+Entre le premier et le deuxième trimestre de 2026, le taux de chômage strict a reculé de 1,3 point, passant de 10,8% à 9,5%, de 13,5% à 11,9% en milieu urbain (-1,6 point) et de 6,1% à 5,4% en milieu rural (-0,7 point).
+Les taux de chômage strict des hommes et des femmes ont enregistré une baisse de 1,3 point, au cours de la même période, passant respectivement de 9,4% à 8,1% et de 16,1% à 14,8%.
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans 35-44 ans 45 ans ou plus
+En outre, ce taux a connu une baisse pour toutes les catégories d’âge ; de -2 points parmi les jeunes âgés de 15 à 24 ans, passant de 29,2% à 27,2%, de -1,6 point les personnes âgées de 25 à 34 ans, passant de 16,1% à 14,5%, et de -0,8 point parmi les personnes âgées de 35 à 44 ans et parmi celles âgées de 45 ans et plus, passant respectivement de 6,5% à 5,7% et de 4,2% à 3,4%.
+
+===== extrait 15 (page 5) - 77 mots =====
+[Document : emploi_t2_2026_fr]
+Entre le premier et le deuxième trimestre de 2026, le taux composite de la sous-utilisation de la main-d'œuvre a reculé de 3,6 points, passant de 22,5% à 18,9%, de 24,8% à 21% en milieu urbain (-3,8 points) et de 18,3% à 15,2% en milieu rural (-3,1 points). Ce taux a enregistré une baisse de 4,4 points parmi les femmes, de 31,1% à 26,7% et de 3,3 points parmi les hommes, de 19,9% à 16,6%.
+
+===== extrait 16 (page 6) - 223 mots =====
+[Document : emploi_t2_2026_fr]
+SITUATION RÉGIONALE DU MARCHÉ DU TRAVAIL
+Taux combiné du chômage strict et du sous-emploi lié à la durée de travail Le taux combiné du chômage strict et du sous-emploi lié à la durée de travail, qui mesure la main-d’œuvre subissant une insuffisance de temps de travail (totale ou partielle), se situe à 14% au deuxième trimestre 2026. Ce taux est de 15,9% en milieu urbain et 10,8% en milieu rural. Il se situe à 17,6% pour les femmes contre 13% pour les hommes.
+Quatre régions affichent des taux de participation à la main d’œuvre supérieurs à la moyenne nationale (42,2%). Il s’agit des régions de Dakhla-Oued Ed-Dahab avec 59,2%, de Tanger-Tétouan-Al Hoceima avec 46,8%, de Casablanca-Settat avec 46,7% et de Marrakech-Safi avec 43,1%. En revanche, les taux les plus bas sont enregistrés dans les régions de Drâa-Tafilalet (30,5%), de l’Oriental (36,6%), de Souss-Massa (37,6%), et de Laâyoune-Sakia El Hamra (39,7%).
+Figure 5 Taux combiné du chômage strict et du sous-emploi lié à la durée de travail selon certaines catégories de la population au deuxième trimestre 2026
+Figure 7 Taux participation à la main d’œuvre selon les régions au deuxième trimestre de 2026 (en%)
+59,2
+40,2
+Béni Mellal-Khénifra
+46,8
+40.0
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans 35-44 ans 45 ans ou plus
+Dakhla-Oued Ed-Dahab Tanger-Tétouan-Al Hoceima
+Fès-Meknès
+46,7
+
+===== extrait 17 (page 6) - 193 mots =====
+[Document : emploi_t2_2026_fr]
+59,2
+40,2
+Béni Mellal-Khénifra
+46,8
+40.0
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans 35-44 ans 45 ans ou plus
+Dakhla-Oued Ed-Dahab Tanger-Tétouan-Al Hoceima
+Fès-Meknès
+46,7
+39,7
+Casablanca-Settat
+Laâyoune-Sakia El Hamra
+43,1
+37,6
+Marrakech-Safi
+42,2
+36,6
+Ensemble
+Oriental Souss-Massa
+Le taux combiné du chômage strict et du sous-emploi lié à la durée de travail a reculé de 2,6 points par rapport au trimestre précédent, passant de 16,6% à 14%, de 18,3% à 15,9% en milieu urbain (-2,4 points) et de 13,6% à 10,8% en milieu rural (-2,8 points).
+42,2 30,5
+Rabat-Salé-Kénitra Drâa-Tafilalet
+40,8
+Guelmim-Oued Noun
+Taux combiné du chômage strict et la main-d’œuvre potentielle Le taux combiné du chômage strict et la main-d’œuvre potentielle, qui mesure la pression actuelle et potentielle sur le marché du travail, s’établit à 14,7% au deuxième trimestre 2026, 17,3% en milieu urbain et 10% en milieu rural. Un écart très marqué est enregistré entre les hommes et les femmes ; ce taux s’établit à 24,2% pour les femmes contre 11,9% pour les hommes.
+Figure 6 Taux combiné du chômage strict et la main-d’œuvre potentielle selon certaines catégories de la population au deuxième trimestre 2026
+
+===== extrait 18 (page 6) - 166 mots =====
+[Document : emploi_t2_2026_fr]
+Figure 6 Taux combiné du chômage strict et la main-d’œuvre potentielle selon certaines catégories de la population au deuxième trimestre 2026
+S’agissant du taux combiné du chômage strict et de la main-d'œuvre potentielle, les taux les plus élevés sont observés dans la région de Laâyoune-Sakia El Hamra (26,2%), de Guelmim-Oued Noun (24,9%), de l’Oriental (20,1%), et de Fès-Meknès (18,8%). Avec moins d’acuité, une région dépassent la moyenne nationale (14,7%) à savoir Casablanca-Settat (16,7%). Cependant, les régions de Dakhla-Oued Ed-Dahab, de Tanger-Tétouan-Al Hoceima et de Béni Mellal-Khénifra enregistrent les taux les plus bas, respectivement 7,1%, 9,4% et 11,6%.
+Figure 8 Taux combiné de chômage strict et de la main-d’œuvre potentielle selon les régions au deuxième trimestre de 2026 (en%)
+26,2
+13,1
+Laâyoune-Sakia El Hamra
+Rabat-Salé-Kénitra
+12,5
+24,9
+Drâa-Tafilalet
+Guelmim-Oued Noun
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans 35-44 ans 45 ans ou plus
+12,0
+20,1
+Marrakech-Safi
+Oriental
+11,6
+18,8
+Béni Mellal-Khénifra
+Fès-Meknès
+16,7
+9,4
+Casablanca-Settat
+Tanger-Tétouan-Al Hoceima
+14,7 7,1
+Ensemble Dakhla-Oued Ed-Dahab
+
+===== extrait 19 (page 6) - 118 mots =====
+[Document : emploi_t2_2026_fr]
+Rabat-Salé-Kénitra
+12,5
+24,9
+Drâa-Tafilalet
+Guelmim-Oued Noun
+National Urbain Rural Masculin Feminin 15-24 ans 25-34 ans 35-44 ans 45 ans ou plus
+12,0
+20,1
+Marrakech-Safi
+Oriental
+11,6
+18,8
+Béni Mellal-Khénifra
+Fès-Meknès
+16,7
+9,4
+Casablanca-Settat
+Tanger-Tétouan-Al Hoceima
+14,7 7,1
+Ensemble Dakhla-Oued Ed-Dahab
+Par rapport au premier trimestre de 2026, le taux combiné du chômage strict et la main-d’œuvre potentielle a reculé de 2,4 points, passant de 17,1% à 14,7%, de 20,4% à 17,3% en milieu urbain (-3,1 points) et de 11,2% à 10% en milieu rural (-1,1 point). Ce taux a enregistré une baisse de 3,7 points parmi les femmes, de 27,9% à 24,2% et de 2 points parmi les hommes, de 13,9% à 11,9%.
+14,6
+Souss-Massa
+
+===== extrait 20 (page 7) - 203 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestrielles du marché de travail (valeurs dans l'ordre des colonnes ci-dessus)
+par milieu de résidence > Premier Premier trimestre trimestre 2026 2026 Deuxième Deuxième trimestre trimestre — 2026 | 2026
+Urbain Rural National Urbain Rural National > Population en âge de travailler (milliers) — 18.022 | 9.753 | 27.775 | 18.123 | 9.763 | 27.886
+Urbain Rural National Urbain Rural National > Main-d'œuvre (milliers) — 7.394 | 4.224 | 11.617 | 7.472 | 4.292 | 11.764
+Urbain Rural National Urbain Rural National > Taux de féminité (%) — 23,1 | 17,3 | 21 | 23,6 | 18 | 21,5
+Urbain Rural National Urbain Rural National > Personnes en emploi contre revenu (milliers) — 6.397 | 3.967 | 10.364 | 6.583 | 4.060 | 10.643
+Urbain Rural National Urbain Rural National > Personnes au chômage strict (milliers) — 997 | 256 | 1.253 | 889 | 232 | 1.121
+Urbain Rural National Urbain Rural National > Personnes hors main-d'œuvre (milliers) — 10.628 | 5.530 | 16.158 | 10.651 | 5.472 | 16.122
+Urbain Rural National Urbain Rural National > Dont la main-d'œuvre potentielle (milliers) — 640 | 244 | 884 | 490 | 221 | 711
+
+===== extrait 21 (page 7) - 272 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestrielles du marché de travail (valeurs dans l'ordre des colonnes ci-dessus)
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) — 41 | 43,3 | 41,8 | 41,2 | 44 | 42,2
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon le sexe > Masculin — 64,4 | 69,8 | 66,4 | 64,3 | 70,2 | 66,5
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon le sexe > Féminin — 18,6 | 15,4 | 17,5 | 19,1 | 16,2 | 18,1
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon l’âge > 15-24 ans — 21,6 | 26,5 | 23,4 | 20,9 | 26,2 | 22,9
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon l’âge > 25-34 ans — 57,2 | 55,7 | 56,7 | 57,3 | 56 | 56,8
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon l’âge > 35-44 ans — 57 | 55,5 | 56,5 | 58,6 | 56,1 | 57,7
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon l’âge > 45 ans et plus — 35,9 | 41,9 | 38 | 36,1 | 43,4 | 38,7
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon le diplôme > Aucun diplôme — 33,2 | 41,8 | 37,3 | 33,5 | 43,3 | 38,1
+
+===== extrait 22 (page 7) - 263 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestrielles du marché de travail (valeurs dans l'ordre des colonnes ci-dessus)
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon le diplôme > Diplôme de base — 37,9 | 42,7 | 39,4 | 37,7 | 42,3 | 39,2
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon le diplôme > Diplôme intermédiaire — 45,7 | 48,5 | 46,1 | 46 | 48,3 | 46,3
+Urbain Rural National Urbain Rural National > Taux de participation à la main-d'œuvre (%) > Selon le diplôme > Diplôme avancé — 67,8 | 75,8 | 68,7 | 69,1 | 71,3 | 69,4
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) — 35,5 | 40,7 | 37,3 | 36,3 | 41,6 | 38,2
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon le sexe > Masculin — 56,9 | 65,7 | 60,1 | 58 | 66,6 | 61,1
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon le sexe > Féminin — 14,9 | 14,2 | 14,7 | 15,6 | 15,1 | 15,4
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon l’âge > 15-24 ans — 13,4 | 21,9 | 16,6 | 13,5 | 21,9 | 16,6
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon l’âge > 25-34 ans — 45,5 | 51,8 | 47,6 | 46,9 | 52,2 | 48,6
+
+===== extrait 23 (page 7) - 256 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestrielles du marché de travail (valeurs dans l'ordre des colonnes ci-dessus)
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon l’âge > 35-44 ans — 52,6 | 53,2 | 52,8 | 54,5 | 54,4 | 54,4
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon l’âge > 45 ans et plus — 34,1 | 40,8 | 36,4 | 34,6 | 42,4 | 37,3
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon le diplôme > Aucun diplôme — 30,9 | 40,3 | 35,4 | 31,8 | 42,2 | 36,7
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon le diplôme > Diplôme de base — 32,3 | 39,7 | 34,6 | 32,7 | 39 | 34,7
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon le diplôme > Diplôme intermédiaire — 37,1 | 41,5 | 37,7 | 38,4 | 41,7 | 38,9
+Urbain Rural National Urbain Rural National > Taux d'emploi contre revenu (%) > Selon le diplôme > Diplôme avancé — 56,1 | 60,7 | 56,6 | 58 | 56,2 | 57,8
+Répartition de l’emploi contre revenu selon les secteurs d’activité économique > Agriculture, sylviculture, pêche — 5,5 | 55,2 | 24,5 | 5,4 | 54,5 | 24,1
+Répartition de l’emploi contre revenu selon les secteurs d’activité économique > Industrie — 17,7 | 7 | 13,6 | 17,6 | 7,3 | 13,7
+
+===== extrait 24 (page 7) - 117 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestrielles du marché de travail (valeurs dans l'ordre des colonnes ci-dessus)
+Répartition de l’emploi contre revenu selon les secteurs d’activité économique > Construction — 12,2 | 13,4 | 12,7 | 12,3 | 13,5 | 12,7
+Répartition de l’emploi contre revenu selon les secteurs d’activité économique > Services — 64,3 | 24,4 | 49,1 | 64,5 | 24,7 | 49,3
+Répartition de l’emploi contre revenu selon les secteurs d’activité économique > Activités non déterminées — 0,2 | 0 | 0,1 | 0,2 | 0 | 0,1
+Répartition de l’emploi contre revenu selon les secteurs d’activité économique > Ensemble — 100 | 100 | 100 | 100 | 100 | 100
+
+===== extrait 25 (page 8) - 241 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestriels du marché de travail par milieu de résidence (suite) (en%) Indicateurs Premier trimestre 2026 Deuxième trimestre 2026
+Taux composite de la sous-utilisation — Urbain 24,8 ; Rural 18,3 ; National 22,5 ; Urbain 21 ; Rural 15,2 ; National 18,9
+de la main-d'œuvre > Selon le sexe > Masculin — Urbain 21,1 ; Rural 17,9 ; National 19,9 ; Urbain 17,9 ; Rural 14,5 ; National 16,6
+de la main-d'œuvre > Selon le sexe > Féminin — Urbain 35,6 ; Rural 20 ; National 31,1 ; Urbain 30,5 ; Rural 18 ; National 26,7
+de la main-d'œuvre > Selon l’âge > 15-24 ans — Urbain 52,7 ; Rural 34,4 ; National 45,3 ; Urbain 48,0 ; Rural 33,0 ; National 41,7
+de la main-d'œuvre > Selon l’âge > 25-34 ans — Urbain 31,7 ; Rural 20,5 ; National 28,2 ; Urbain 28,3 ; Rural 19,3 ; National 25,4
+de la main-d'œuvre > Selon l’âge > 35-44 ans — Urbain 18,6 ; Rural 17,3 ; National 18,2 ; Urbain 15,3 ; Rural 12,3 ; National 14,3
+de la main-d'œuvre > Selon l’âge > 45 ans et plus — Urbain 14,1 ; Rural 11,3 ; National 13,1 ; Urbain 10,8 ; Rural 7,8 ; National 9,7
+de la main-d'œuvre > Selon le diplôme > Aucun diplôme — Urbain 18,6 ; Rural 14,6 ; National 16,5 ; Urbain 14,5 ; Rural 10,2 ; National 12,2
+
+===== extrait 26 (page 8) - 265 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestriels du marché de travail par milieu de résidence (suite) (en%) Indicateurs Premier trimestre 2026 Deuxième trimestre 2026
+de la main-d'œuvre > Selon le diplôme > Diplôme de base — Urbain 27,3 ; Rural 22,1 ; National 25,5 ; Urbain 24,3 ; Rural 20,4 ; National 23
+de la main-d'œuvre > Selon le diplôme > Diplôme intermédiaire — Urbain 31 ; Rural 28,5 ; National 30,6 ; Urbain 25,9 ; Rural 29,3 ; National 26,4
+de la main-d'œuvre > Selon le diplôme > Diplôme avancé — Urbain 24,7 ; Rural 28,8 ; National 25,2 ; Urbain 21,7 ; Rural 31 ; National 22,7
+de la main-d'œuvre > Taux de chômage strict — Urbain 13,5 ; Rural 6,1 ; National 10,8 ; Urbain 11,9 ; Rural 5,4 ; National 9,5
+de la main-d'œuvre > Taux de chômage strict > Selon le sexe > Masculin — Urbain 11,6 ; Rural 5,8 ; National 9,4 ; Urbain 9,9 ; Rural 5,1 ; National 8,1
+de la main-d'œuvre > Taux de chômage strict > Selon le sexe > Féminin — Urbain 19,8 ; Rural 7,3 ; National 16,1 ; Urbain 18,3 ; Rural 6,7 ; National 14,8
+de la main-d'œuvre > Taux de chômage strict > Selon l’âge > 15-24 ans — Urbain 38 ; Rural 17,2 ; National 29,2 ; Urbain 35,4 ; Rural 16,4 ; National 27,2
+de la main-d'œuvre > Taux de chômage strict > Selon l’âge > 25-34 ans — Urbain 20,5 ; Rural 6,9 ; National 16,1 ; Urbain 18,2 ; Rural 6,7 ; National 14,5
+
+===== extrait 27 (page 8) - 285 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestriels du marché de travail par milieu de résidence (suite) (en%) Indicateurs Premier trimestre 2026 Deuxième trimestre 2026
+de la main-d'œuvre > Taux de chômage strict > Selon l’âge > 35-44 ans — Urbain 7,7 ; Rural 4,1 ; National 6,5 ; Urbain 7 ; Rural 3,1 ; National 5,7
+de la main-d'œuvre > Taux de chômage strict > Selon l’âge > 45 ans et plus — Urbain 5,1 ; Rural 2,8 ; National 4,2 ; Urbain 4,1 ; Rural 2,3 ; National 3,4
+de la main-d'œuvre > Taux de chômage strict > Selon le diplôme > Aucun diplôme — Urbain 6,9 ; Rural 3,7 ; National 5,2 ; Urbain 5,3 ; Rural 2,5 ; National 3,8
+de la main-d'œuvre > Taux de chômage strict > Selon le diplôme > Diplôme de base — Urbain 14,6 ; Rural 7,1 ; National 12 ; Urbain 13,3 ; Rural 7,8 ; National 11,4
+de la main-d'œuvre > Taux de chômage strict > Selon le diplôme > Diplôme intermédiaire — Urbain 18,9 ; Rural 14,4 ; National 18,2 ; Urbain 16,4 ; Rural 13,7 ; National 16
+de la main-d'œuvre > Taux de chômage strict > Selon le diplôme > Diplôme avancé — Urbain 17,3 ; Rural 20 ; National 17,6 ; Urbain 16,2 ; Rural 21,3 ; National 16,7
+de la main-d'œuvre > Taux combiné du chômage strict et du — Urbain 18,3 ; Rural 13,6 ; National 16,6 ; Urbain 15,9 ; Rural 10,8 ; National 14
+sous-emploi lié à la durée de travail > Selon le sexe > Masculin — Urbain 16,6 ; Rural 14,3 ; National 15,7 ; Urbain 14 ; Rural 11,4 ; National 13
+
+===== extrait 28 (page 8) - 280 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestriels du marché de travail par milieu de résidence (suite) (en%) Indicateurs Premier trimestre 2026 Deuxième trimestre 2026
+sous-emploi lié à la durée de travail > Selon le sexe > Féminin — Urbain 23,9 ; Rural 10,2 ; National 19,8 ; Urbain 21,7 ; Rural 8,3 ; National 17,6
+sous-emploi lié à la durée de travail > Selon l’âge > 15-24 ans — Urbain 41,8 ; Rural 25,7 ; National 35 ; Urbain 38,6 ; Rural 23,1 ; National 32
+sous-emploi lié à la durée de travail > Selon l’âge > 25-34 ans — Urbain 25 ; Rural 16,1 ; National 22,1 ; Urbain 22,2 ; Rural 14,5 ; National 19,7
+sous-emploi lié à la durée de travail > Selon l’âge > 35-44 ans — Urbain 13,2 ; Rural 13,3 ; National 13,2 ; Urbain 11,7 ; Rural 8,8 ; National 10,7
+sous-emploi lié à la durée de travail > Selon l’âge > 45 ans et plus — Urbain 9,9 ; Rural 7,9 ; National 9,2 ; Urbain 7,7 ; Rural 5,7 ; National 6,9
+sous-emploi lié à la durée de travail > Selon le diplôme > Aucun diplôme — Urbain 13,7 ; Rural 10,7 ; National 12,1 ; Urbain 11 ; Rural 7,3 ; National 9
+sous-emploi lié à la durée de travail > Selon le diplôme > Diplôme de base — Urbain 19,9 ; Rural 16,5 ; National 18,7 ; Urbain 17,7 ; Rural 14,3 ; National 16,5
+sous-emploi lié à la durée de travail > Selon le diplôme > Diplôme intermédiaire — Urbain 22,1 ; Rural 21,1 ; National 21,9 ; Urbain 19,4 ; Rural 20,7 ; National 19,6
+
+===== extrait 29 (page 8) - 254 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestriels du marché de travail par milieu de résidence (suite) (en%) Indicateurs Premier trimestre 2026 Deuxième trimestre 2026
+sous-emploi lié à la durée de travail > Selon le diplôme > Diplôme avancé — Urbain 19,8 ; Rural 23,9 ; National 20,3 ; Urbain 17,6 ; Rural 25,9 ; National 18,5
+sous-emploi lié à la durée de travail > Taux combiné du chômage strict et — Urbain 20,4 ; Rural 11,2 ; National 17,1 ; Urbain 17,3 ; Rural 10 ; National 14,7
+la main-d'œuvre potentielle > Selon le sexe > Masculin — Urbain 16,4 ; Rural 9,8 ; National 13,9 ; Urbain 13,9 ; Rural 8,5 ; National 11,9
+la main-d'œuvre potentielle > Selon le sexe > Féminin — Urbain 32,2 ; Rural 17,4 ; National 27,9 ; Urbain 27,5 ; Rural 16,5 ; National 24,2
+la main-d'œuvre potentielle > Selon l’âge > 15-24 ans — Urbain 49,6 ; Rural 26,9 ; National 40,4 ; Urbain 45,3 ; Rural 27,1 ; National 37,6
+la main-d'œuvre potentielle > Selon l’âge > 25-34 ans — Urbain 27,6 ; Rural 11,8 ; National 22,6 ; Urbain 24,6 ; Rural 11,9 ; National 20,5
+la main-d'œuvre potentielle > Selon l’âge > 35-44 ans — Urbain 13,5 ; Rural 8,6 ; National 11,8 ; Urbain 10,7 ; Rural 6,8 ; National 9,4
+la main-d'œuvre potentielle > Selon l’âge > 45 ans et plus — Urbain 9,5 ; Rural 6,4 ; National 8,3 ; Urbain 7,4 ; Rural 4,5 ; National 6,3
+
+===== extrait 30 (page 8) - 139 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 1 Principaux indicateurs trimestriels du marché de travail par milieu de résidence (suite) (en%) Indicateurs Premier trimestre 2026 Deuxième trimestre 2026
+la main-d'œuvre potentielle > Selon le diplôme > Aucun diplôme — Urbain 12,3 ; Rural 8 ; National 10 ; Urbain 9 ; Rural 5,6 ; National 7,2
+la main-d'œuvre potentielle > Selon le diplôme > Diplôme de base — Urbain 22,5 ; Rural 13,4 ; National 19,4 ; Urbain 20,2 ; Rural 14,3 ; National 18,2
+la main-d'œuvre potentielle > Selon le diplôme > Diplôme intermédiaire — Urbain 28,1 ; Rural 22,4 ; National 27,3 ; Urbain 23,2 ; Rural 23 ; National 23,2
+la main-d'œuvre potentielle > Selon le diplôme > Diplôme avancé — Urbain 22,4 ; Rural 25,1 ; National 22,7 ; Urbain 20,3 ; Rural 26,7 ; National 21
+
+===== extrait 31 (page 9) - 155 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux participation à la main d’œuvre Premier trimestre 2026 Deuxième 2026 trimestre (valeurs dans l'ordre des colonnes ci-dessus)
+Tanger-Tétouan-Al Hoceïma — 42,1 | 55,3 | 46,4 | 41,9 | 57 | 46,8
+Oriental — 35,2 | 40,9 | 37 | 34,8 | 40,3 | 36,6
+Fès-Meknès — 38,7 | 38,2 | 38,5 | 39,8 | 40,3 | 40
+Rabat-Salé-Kénitra — 41,7 | 45 | 42,6 | 40,9 | 45,6 | 42,2
+Béni Mellal-Khénifra — 36,2 | 42,7 | 39,3 | 36 | 44,9 | 40,2
+Casablanca-Settat — 44,1 | 50,5 | 45,6 | 45,3 | 51,1 | 46,7
+Marrakech-Safi — 41,3 | 43,1 | 42,2 | 41,8 | 44,3 | 43,1
+Drâa-Tafilalet — 35,1 | 28,7 | 31,1 | 35,1 | 27,7 | 30,5
+
+===== extrait 32 (page 9) - 181 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux participation à la main d’œuvre Premier trimestre 2026 Deuxième 2026 trimestre (valeurs dans l'ordre des colonnes ci-dessus)
+Souss-Massa — 41,7 | 34,3 | 38,8 | 41,3 | 31,7 | 37,6
+Guelmim-Oued Noun — 35,8 | 40,1 | 37,2 | 37,2 | 47,6 | 40,8
+Ensemble — 41 | 43,3 | 41,8 | 41,2 | 44 | 42,2
+Taux emploi contre revenu > Tanger-Tétouan-Al Hoceïma — 38,1 | 53,3 | 43 | 38,2 | 56 | 43,9
+Taux emploi contre revenu > Oriental — 28,8 | 37,1 | 31,5 | 29,7 | 36,4 | 31,9
+Taux emploi contre revenu > Fès-Meknès — 32 | 35 | 33,1 | 34 | 38,7 | 35,6
+Taux emploi contre revenu > Rabat-Salé-Kénitra — 36,2 | 42,6 | 37,9 | 36,5 | 43,9 | 38,4
+Taux emploi contre revenu > Béni Mellal-Khénifra — 31,1 | 39,8 | 35,2 | 32 | 42,6 | 37
+
+===== extrait 33 (page 9) - 158 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux participation à la main d’œuvre Premier trimestre 2026 Deuxième 2026 trimestre (valeurs dans l'ordre des colonnes ci-dessus)
+Taux emploi contre revenu > Casablanca-Settat — 37,5 | 47 | 39,8 | 38,7 | 47 | 40,7
+Taux emploi contre revenu > Marrakech-Safi — 37 | 41,3 | 39,2 | 37,5 | 41,8 | 39,7
+Taux emploi contre revenu > Drâa-Tafilalet — 31,1 | 26,5 | 28,2 | 31 | 26,1 | 28
+Taux emploi contre revenu > Souss-Massa — 38 | 32 | 35,6 | 38,2 | 29,7 | 34,9
+Taux emploi contre revenu > Guelmim-Oued Noun — 29,7 | 35,7 | 31,7 | 32,5 | 40,3 | 35,2
+Taux emploi contre revenu > Ensemble — 35,5 | 40,7 | 37,3 | 36,3 | 41,6 | 38,2
+
+===== extrait 34 (page 10) - 159 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (suite) (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux composite de la sous-utilisation de la main-d’œuvre (valeurs dans l'ordre des colonnes ci-dessus)
+Tanger-Tétouan-Al Hoceïma — 20,1 | 13,6 | 17,6 | 19,2 | 9,8 | 15,6
+Oriental — 33,2 | 22,7 | 29,5 | 28,8 | 21,5 | 26,2
+Fès-Meknès — 32,0 | 30,6 | 31,5 | 25,0 | 20,5 | 23,4
+Béni Mellal-Khénifra — 25,5 | 17,5 | 21,5 | 20,9 | 12,6 | 16,6
+Casablanca-Settat — 26,7 | 20,5 | 25,1 | 22,2 | 16,5 | 20,7
+Marrakech-Safi — 20,7 | 13,5 | 17,0 | 17,9 | 16,0 | 16,9
+Souss-Massa 16,8 14,6ms — 16,1 | 17,6 | 17,4 | 17,6
+Dakhla-Oued Ed-Dahab . . 12,7ms . . 8,6ms > Ensemble — 24,8 | 18,3 | 22,5 | 21,0 | 15,2 | 18,9
+
+===== extrait 35 (page 10) - 223 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (suite) (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux composite de la sous-utilisation de la main-d’œuvre (valeurs dans l'ordre des colonnes ci-dessus)
+Taux de chômage strict > Oriental — 18,0 | 9,4 | 14,9 | 14,4 | 9,7 | 12,7
+Taux de chômage strict > Fès-Meknès — 17,2 | 8,2 | 14,2 | 14,5 | 4,0 | 10,9
+Taux de chômage strict > Casablanca-Settat — 14,9 | 6,8 | 12,7 | 14,5 | 8,0 | 12,8
+Taux de chômage strict > Marrakech-Safi 10,3 4,1ms — 7,0 | 10,3 | 5,6 | 7,9
+Dakhla-Oued Ed-Dahab . . ps . . ps > Ensemble — 13,5 | 6,1 | 10,8 | 11,9 | 5,4 | 9,5
+Taux combiné du chômage strict et du sous-emploi lié à la durée de travail > Oriental — 25,4 | 18,5 | 22,9 | 21,6 | 15,7 | 19,5
+Taux combiné du chômage strict et du sous-emploi lié à la durée de travail > Fès-Meknès — 22,7 | 19,3 | 21,6 | 19,1 | 10,0 | 16,0
+Taux combiné du chômage strict et du sous-emploi lié à la durée de travail > Béni Mellal-Khénifra — 20,1 | 14,3 | 17,1 | 16,5 | 10,0 | 13,1
+
+===== extrait 36 (page 10) - 245 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (suite) (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux composite de la sous-utilisation de la main-d’œuvre (valeurs dans l'ordre des colonnes ci-dessus)
+Taux combiné du chômage strict et du sous-emploi lié à la durée de travail > Casablanca-Settat — 21,0 | 16,7 | 19,8 | 18,1 | 13,8 | 17,0
+Taux combiné du chômage strict et du sous-emploi lié à la durée de travail > Marrakech-Safi — 15,3 | 10,2 | 12,6 | 14,5 | 11,6 | 13,0
+Dakhla-Oued Ed-Dahab . . 9,0ms . . 3,9ms > Ensemble — 18,3 | 13,6 | 16,6 | 15,9 | 10,8 | 14,0
+Taux combiné du chômage strict et de la main-d’œuvre potentielle > Oriental — 26,5 | 14,1 | 22,2 | 22,3 | 16,0 | 20,1
+Taux combiné du chômage strict et de la main-d’œuvre potentielle > Fès-Meknès — 27,2 | 21,0 | 25,1 | 20,7 | 15,2 | 18,8
+Taux combiné du chômage strict et de la main-d’œuvre potentielle > Béni Mellal-Khénifra — 19,8 | 10,3 | 15,0 | 15,8 | 7,7 | 11,6
+Taux combiné du chômage strict et de la main-d’œuvre potentielle > Casablanca-Settat — 21,1 | 11,1 | 18,4 | 18,8 | 10,9 | 16,7
+Taux combiné du chômage strict et de la main-d’œuvre potentielle > Marrakech-Safi — 16,0 | 7,7 | 11,7 | 13,9 | 10,3 | 12,0
+
+===== extrait 37 (page 10) - 90 mots =====
+[Document : emploi_t2_2026_fr]
+[Tableau] Tableau 2 Indicateurs régionaux du marché du travail par milieu de résidence (suite) (en %) Premier trimestre 2026 Deuxième trimestre 2026 Indicateurs Urbain Rural National Urbain Rural National Taux composite de la sous-utilisation de la main-d’œuvre (valeurs dans l'ordre des colonnes ci-dessus)
+Taux combiné du chômage strict et de la main-d’œuvre potentielle > Souss-Massa 14,3 11,2ms — 13,2 | 14,9 | 13,9 | 14,6
+Dakhla-Oued Ed-Dahab . . 9,6ms . . 7,1ms > Ensemble — 20,4 | 11,2 | 17,1 | 17,3 | 10,0 | 14,7
+
+===== extrait 38 (page 11) - 182 mots =====
+[Document : emploi_t2_2026_fr]
+MAIN-D’ŒUVRE POTENTIELLE : PERSONNES APPARTENANT AU HALO AUTOUR DU CHÔMAGE STRICT
+CONCEPTS ET DÉFINITION RELATIFS À LA MAIN D’ŒUVRE ET À LA POPULATION HORS MAIN D’ŒUVRE
+Main-d’œuvre potentielle (Les personnes appartenant au halo autour du chômage strict) est une sous-catégorie des personnes hors de la main-d’œuvre qui ne satisfont que l’une des conditions 2 et 3 du chômage strict. Il s’agit donc :
+LA MAIN-D’ŒUVRE La main-œuvre regroupe les personnes âgées de 15 ans et plus en emploi contre revenu et les personnes au chômage strict.
+TAUX DE PARTICIPATION DE LA MAIN-D’ŒUVRE Taux de participation de la main-d’œuvre : [la main d’œuvre âgée de 15 ans et plus / Population en âge de travailler] x 100
+des personnes qui ont cherché un travail rémunéré ou fait des démarches pour commencer un projet, au cours des quatre semaines précédant leur interview, mais qui ne sont pas disponibles pour prendre un emploi dans les deux semaines suivant leur interview et n’auraient pas pu prendre un emploi si une opportunité professionnelle s’était présentée au cours de la semaine précédant leur interview ;
+
+===== extrait 39 (page 11) - 214 mots =====
+[Document : emploi_t2_2026_fr]
+des personnes qui n’ont pas cherché un travail rémunéré et n’ont fait aucune démarche pour commencer un projet, au cours des quatre semaines précédant leur interview, mais qui sont disponibles pour prendre un emploi dans les deux semaines suivant leur interview ou auraient pu prendre un emploi si une opportunité professionnelle s’était présentée au cours de la semaine précédant leur interview.
+PERSONNES EN EMPLOI CONTRE REVENU Les personnes en emploi contre revenu sont l’ensemble des personnes ayant eﬀectué au moins une heure de travail pour produire des biens ou services en échange d’une rémunération ou d’un proﬁt (individuel ou familial) au cours de la semaine précédant leur interview, et des personnes pourvues d’un emploi mais qui en étaient temporairement absentes pour un motif tel qu’une maladie, un congé annuel, un congé de maternité, un conﬂit du travail, une formation, une intempérie, etc.
+LE SOUS-EMPLOI LIÉ À LA DURÉE DU TRAVAIL Elle est constituée des personnes en emploi contre revenu âgés de 15 ans et plus disposées à faire des heures complémentaires, disponibles pour le faire et ayant travaillé au cours de la semaine de référence pendant moins de 48 heures.
+LES INDICATEURS DE LA SOUS-UTILISATION DE LA MAIN-D’ŒUVRE
+•
+Taux de chômage strict : [personnes au chômage strict /main-d’œuvre] x100 (SU1).
+
+===== extrait 40 (page 11) - 172 mots =====
+[Document : emploi_t2_2026_fr]
+LES INDICATEURS DE LA SOUS-UTILISATION DE LA MAIN-D’ŒUVRE
+•
+Taux de chômage strict : [personnes au chômage strict /main-d’œuvre] x100 (SU1).
+TAUX D’EMPLOI CONTRE REVENU Taux d’emploi contre revenu : [Personnes en emploi âgées de 15 ans et plus / Population en âge de travailler] x 100
+•
+Taux combiné du sous-emploi lié à la durée de travail et du chômage strict : (personnes en sous-emploi lié à la durée de travail + personnes au chômage strict) /main-d’œuvre] x 100 (SU2).
+PERSONNES AU CHÔMAGE STRICT Les personnes au chômage strict sont les personnes âgées de 15 ans et plus qui répondent simultanément à trois conditions :
+•
+Taux combiné du chômage strict et de la main-d’œuvre potentielle : [(personnes au chômage strict + main-d’œuvre potentielle)/( la main-d’œuvre + la main-d’œuvre potentielle)] x 100 (SU3).
+•
+Taux composite de la sous-utilisation de la main-d’œuvre : [(personnes en sous-emploi lié à la de travail + personnes au chômage strict + main-d’œuvre potentielle) /(la main-d’œuvre + la main-d’œuvre potentielle)] x 100 (SU4).
+
+===== extrait 41 (page 11) - 219 mots =====
+[Document : emploi_t2_2026_fr]
+•
+Taux composite de la sous-utilisation de la main-d’œuvre : [(personnes en sous-emploi lié à la de travail + personnes au chômage strict + main-d’œuvre potentielle) /(la main-d’œuvre + la main-d’œuvre potentielle)] x 100 (SU4).
+être sans emploi au cours de la semaine précédant leur interview ; avoir cherché un travail rémunéré ou fait des démarches pour commencer un projet, au cours des quatre semaines précédant leur interview ; être disponible pour prendre un emploi dans les deux semaines suivant leur interview ou avoir pu prendre un emploi si une opportunité professionnelle s’était présentée au cours de la semaine précédant leur interview.
+NIVEAU DE DIPLÔME OBTENU
+•
+Les diplômes de base : Certiﬁcats d'études primaires et secondaires collégial, certiﬁcats en initiation et en spécialisation professionnelle.
+•
+Les diplômes intermédiaires : Baccalauréat, certiﬁcats de qualiﬁcation professionnelle, diplômes de technicien et des cadres moyens.
+PERSONNES HORS DE LA MAIN-D'ŒUVRE Les personnes hors de la main-d’œuvre sont les personnes qui ne sont ni en emploi contre revenu ni au chômage strict. Elles sont catégorisées selon deux sous-groupes : les personnes appartenant à la main-d’œuvre potentielle et les personnes hors de la main-d’œuvre et du halo autour du chômage strict.
+•
+Les diplômes avancés : Diplôme de technicien spécialisé, diplômes de l’enseignement supérieur (BTS, CPGE, faculté, grandes écoles et instituts).
+
